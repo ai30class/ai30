@@ -99,6 +99,16 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,3.6vw,38px);lin
   .work .phone-wrap{order:-1}
 }
 
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mini{display:flex;flex-direction:column;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 18px 24px}
+.mini .shot{width:100%;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-bottom:18px}
+.mini .shot img{width:100%;height:auto;aspect-ratio:600/560;object-fit:cover;object-position:top}
+.mini h3{font-family:var(--serif);font-weight:900;font-size:22px;margin:10px 0 6px}
+.mini p{color:var(--muted);font-size:15.5px;margin:0 0 16px}
+.mini .more,.mini .self{margin-top:auto}
+.self{font-size:14.5px;color:var(--soft)}
+@media (max-width:760px){.minis{grid-template-columns:1fr}}
+
 /* share */
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .share{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px 24px;transition:transform .25s ease,box-shadow .25s ease}
@@ -164,7 +174,7 @@ footer a:hover{color:var(--brand)}
 
 <div class="wrap facts reveal">
   <div class="facts-card">
-    <div class="fact"><b>3 個</b><span>用 AI 做的作品</span></div>
+    <div class="fact"><b>6 個</b><span>用 AI 做的作品</span></div>
     <div class="fact"><b>0 行</b><span>自己寫的程式</span></div>
     <div class="fact"><b>30 天</b><span>AI 幼幼班挑戰</span></div>
   </div>
@@ -175,22 +185,22 @@ footer a:hover{color:var(--brand)}
   <section id="work">
     <span class="kicker">WORK</span>
     <h2>我做過的東西</h2>
-    <p class="section-sub">全部都是我跟 AI 一句一句講出來的。不是示範，是真的有人在用。</p>
+    <p class="section-sub">全部都是我跟 AI 一句一句講出來的。不是示範，是真的在用。</p>
 
     <div class="works">
       <article class="work reveal">
         <div>
           <span class="tag">給美業店家</span>
-          <h3>美業管家</h3>
+          <h3>櫻約</h3>
           <p>美睫、美甲、紋繡、美容工作室的線上預約與店務系統。</p>
           <div class="proof">✓ 已經有店家付費在用</div>
           <ul>
             <li>顧客自己在手機上約時段，不用一直回 LINE</li>
             <li>預約、排班、結帳一個地方管完</li>
           </ul>
-          <a class="more" href="https://meiyecrm.com">看美業管家 →</a>
+          <a class="more" href="https://yingyue.app/">看櫻約 →</a>
         </div>
-        <div class="phone-wrap"><div class="phone"><img src="work_meiye.jpg" alt="美業管家畫面" loading="lazy" width="600" height="1300"></div></div>
+        <div class="phone-wrap"><div class="phone"><img src="work_yingyue.jpg" alt="櫻約畫面" loading="lazy" width="600" height="1300"></div></div>
       </article>
 
       <article class="work reveal">
@@ -220,6 +230,30 @@ footer a:hover{color:var(--brand)}
           <a class="more" href="https://copybench-seven.vercel.app">試用文案工作台 →</a>
         </div>
         <div class="phone-wrap"><div class="phone"><img src="work_copy.jpg" alt="文案工作台畫面" loading="lazy" width="600" height="1300"></div></div>
+      </article>
+    </div>
+
+    <div class="minis">
+      <article class="mini reveal">
+        <div class="shot"><img src="work_math.jpg" alt="看懂了教室畫面" loading="lazy" width="600" height="560"></div>
+        <span class="tag">給學生和家長</span>
+        <h3>看懂了教室</h3>
+        <p>丟一題或一段課文進來，AI 一步一步畫成動畫講給你聽，看完還能闖關練習。</p>
+        <a class="more" href="https://math.ai30class.com/#home">去看懂了教室 →</a>
+      </article>
+      <article class="mini reveal">
+        <div class="shot"><img src="work_dance.jpg" alt="Dance Mirror畫面" loading="lazy" width="600" height="560"></div>
+        <span class="tag">給自己練舞的人</span>
+        <h3>Dance Mirror</h3>
+        <p>練舞影片可以鏡像、放慢、一直重複同一段，還能開鏡頭邊看邊跳。影片不會上傳。</p>
+        <a class="more" href="https://dance.ai30class.com/">開來練舞 →</a>
+      </article>
+      <article class="mini reveal">
+        <div class="shot"><img src="work_cards.jpg" alt="讀書行動卡畫面" loading="lazy" width="600" height="560"></div>
+        <span class="tag">給讀完就忘的人</span>
+        <h3>讀書行動卡</h3>
+        <p>四步把一本書變成行動：摘錄、理解、關聯，最後寫下一件今天就能做的事。</p>
+        <span class="self">目前我自己在用，還沒開放</span>
       </article>
     </div>
   </section>
